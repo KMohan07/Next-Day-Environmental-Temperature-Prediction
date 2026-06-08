@@ -127,13 +127,3 @@ This will:
 - Deploy to a Raspberry Pi with DHT22 (temperature/humidity) and BMP280 (pressure) sensors for live inference
 - Implement automated daily retraining as new sensor data accumulates
 
----
-
-## 📄 References
-
-- Pedregosa et al. (2011). *Scikit-learn: Machine Learning in Python.* JMLR, 12, 2825–2830.
-- Breiman, L. (2001). *Random Forests.* Machine Learning, 45(1), 5–32.
-- Friedman, J. H. (2001). *Greedy Function Approximation: A Gradient Boosting Machine.* Annals of Statistics, 29(5), 1189–1232.
-- Hoerl & Kennard (1970). *Ridge Regression: Biased Estimation for Nonorthogonal Problems.* Technometrics, 12(1), 55–67.
-- Harris et al. (2020). *Array Programming with NumPy.* Nature, 585, 357–362.
-- Hunter, J. D. (2007). *Matplotlib: A 2D Graphics Environment.* Computing in Science & Engineering, 9(3), 90–95.
